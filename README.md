@@ -27,11 +27,21 @@ URL publique : `https://omniaframe.cabalex.dev/updates/beta/`. Ils sont envoyés
 À coller une fois dans Forge (site → **Files → Edit Nginx Configuration**, dans le bloc `server` du HTTPS, avant le `location /` existant) :
 
 ```nginx
-location /updates/ {
+location ^~ /updates/ {
     alias /home/forge/omniaframe-updates/;
-    location ~* \.yml$ { add_header Cache-Control "no-cache"; }
+    location ~* \.yml$ {
+        # Un add_header dans une location annule ceux du server : on les répète
+        # (ajouter aussi la ligne Strict-Transport-Security si le server en a une).
+        add_header Cache-Control "no-cache" always;
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header X-Frame-Options "SAMEORIGIN" always;
+    }
 }
 ```
+
+`^~` évite qu'une `location` regex du `server` capte ces URL ; l'alias et la `location` ont tous deux le « / » final (pas de traversée de chemin).
+
+**Qui peut écrire ce dossier.** Toute personne qui peut écrire dans `/home/forge/omniaframe-updates/` peut distribuer un faux installateur à toutes les apps installées (bêta non signée : ADR 0005 du dépôt de l’app). Avec le dossier à `forge`, c'est aussi le cas de tout site du VPS qui tourne sous `forge` (faille PHP, déploiement piégé). Recommandé : un utilisateur Unix dédié aux envois, propriétaire du dossier (755/644), utilisé pour le `rsync` à la place de `forge`.
 
 Puis créer le dossier une fois : `ssh forge@<VPS> 'mkdir -p /home/forge/omniaframe-updates/beta'`.
 
