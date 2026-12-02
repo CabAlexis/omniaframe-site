@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OmniaFrame — compagnon pour Warframe (bêta)</title>
+  <meta name="description" content="OmniaFrame lit les récompenses des reliques et les affiche en direct au-dessus du jeu. Bêta gratuite pour Windows, projet fan-made.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="icon.svg" alt="" width="32" height="32">
+      <span>OmniaFrame</span>
+    </a>
+    <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="badge" data-i18n="badge">Bêta</p>
+      <h1>OmniaFrame</h1>
+      <p class="slogan">Every relic. Every era. One fissure.</p>
+      <p class="pitch" data-i18n="pitch">Un compagnon pour Warframe. À l’ouverture des reliques, OmniaFrame lit les récompenses proposées et affiche leur nom en direct au-dessus du jeu.</p>
+      <div class="cta">
+        <a class="download" id="download" href="updates/beta/OmniaFrame-Setup-latest.exe" download>
+          <span data-i18n="download">Télécharger la bêta</span>
+          <small id="version" data-i18n="windows">Windows 10 et 11</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title" data-i18n="featuresTitle">Ce que fait la bêta</h2>
+      <ul>
+        <li>
+          <h3 data-i18n="f1t">Les 4 récompenses en environ une seconde</h3>
+          <p data-i18n="f1">Dès que l’écran de récompenses s’ouvre, chaque carte est lue et son nom s’affiche au-dessus.</p>
+        </li>
+        <li>
+          <h3 data-i18n="f2t">Presque toutes les langues du jeu</h3>
+          <p data-i18n="f2">Français, anglais, espagnol, allemand, italien, portugais, polonais, turc, japonais, chinois. Pas encore le russe, l’ukrainien, le coréen ni le thaï.</p>
+        </li>
+        <li>
+          <h3 data-i18n="f3t">Quelle que soit la taille du HUD</h3>
+          <p data-i18n="f3">Les cartes sont mesurées à l’écran : rien à régler, même avec une interface agrandie ou réduite.</p>
+        </li>
+        <li>
+          <h3 data-i18n="f4t">Tout reste sur ton PC</h3>
+          <p data-i18n="f4">La lecture se fait en local. Aucune capture ni aucun résultat n’est envoyé sur Internet.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="install" aria-labelledby="install-title">
+      <h2 id="install-title" data-i18n="installTitle">Installation</h2>
+      <ol>
+        <li data-i18n="i1">Windows 10 ou 11, 64 bits. Télécharge l’installateur et lance-le : pas besoin de droits administrateur.</li>
+        <li data-i18n-html="i2">La bêta n’est pas encore signée : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Clique sur <strong>Informations complémentaires</strong>, puis sur <strong>Exécuter quand même</strong>.</li>
+        <li data-i18n="i3">Les mises à jour se font toutes seules : l’app les télécharge en arrière-plan et propose de redémarrer, jamais pendant une fissure.</li>
+        <li data-i18n="i4">Mets Warframe en plein écran fenêtré (borderless) : dans cette bêta, les noms s’affichent dans une fenêtre d’OmniaFrame par-dessus le jeu, invisible en plein écran exclusif.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fan-made, not affiliated with or endorsed by Digital Extremes. Warframe is a trademark of Digital Extremes Ltd.</p>
+    <p><a href="https://github.com/CabAlexis/omniaframe-site/issues" data-i18n="contact">Contact et signalement de problèmes</a></p>
+  </footer>
+</body>
+</html>

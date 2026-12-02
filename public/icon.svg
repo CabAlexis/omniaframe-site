@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OmniaFrame">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#101216" stroke="#2a3140" stroke-width="1.5"/>
+  <path d="M32 9.4 52.1 32 32 54.6 11.9 32Z" fill="#7a67f0"/>
+  <path d="M32 9.4 52.1 32H32Z" fill="#a99bff"/>
+  <path d="M32 18.8 43.8 32 32 45.2 20.2 32Z" fill="#101216"/>
+  <path d="M32 24.4 38.9 32 32 39.6 25.1 32Z" fill="#4fd1e8"/>
+</svg>
