@@ -23,6 +23,7 @@ const TEXTS = {
     i3: 'Updates are automatic: the app downloads them in the background and offers to restart, never during a fissure.',
     i4: 'Set Warframe to borderless fullscreen: in this beta, names are shown in an OmniaFrame window over the game, which exclusive fullscreen hides.',
     contact: 'Contact and bug reports',
+    fanmade: 'Fan-made project, not affiliated with or endorsed by Digital Extremes. Warframe is a trademark of Digital Extremes Ltd.',
     version: (v) => `Version ${v} · Windows 10 and 11`,
     title: 'OmniaFrame — Warframe companion (beta)',
     switchTo: 'Passer en français',

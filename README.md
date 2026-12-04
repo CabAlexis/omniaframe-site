@@ -2,7 +2,7 @@
 
 Page de présentation d'OmniaFrame, compagnon fan-made pour Warframe : <https://omniaframe.cabalex.dev>.
 
-Site statique, sans framework ni build : `public/index.html`, `public/style.css`, `public/main.js`, `public/icon.svg`. Français par défaut, bascule en anglais (bouton en haut à droite, choix retenu dans le navigateur). Aucune image ni aucun visuel de Warframe ou de Digital Extremes.
+Site statique, sans framework ni build : `public/index.html`, `public/style.css`, `public/main.js`, `public/icon.svg` (favicon : symbole Clavis micro) et `public/logo.svg` (en-tête : symbole Clavis compact), tirés du kit de DA CLAVIS v0.5.0. Français par défaut, bascule en anglais (bouton en haut à droite, choix retenu dans le navigateur). Aucune image ni aucun visuel de Warframe ou de Digital Extremes.
 
 ## Comment Forge le sert
 
